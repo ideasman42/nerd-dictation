@@ -7,3 +7,4 @@ some users may find it convenient.
 
 - `Python's pip (setup-tools) <python/readme.rst>`_.
 - `GNU Guix <guix/readme.rst>`_.
+- `Nix <nix/readme.rst>`_.
